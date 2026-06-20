@@ -25,9 +25,9 @@ Full rationale and links for each: [`/research/sources.md`](research/sources.md)
 
 ## What I collected
 
-- **YouTube transcripts** — pulled programmatically with the free [`youtube-transcript-api`](https://pypi.org/project/youtube-transcript-api/) (no API key needed). → [`/research/youtube-transcripts/`](research/youtube-transcripts/)
-- **LinkedIn posts** — collected from publicly accessible sources (authors' own newsletters/blogs, public post URLs, podcast show notes, quoted excerpts), since LinkedIn blocks automated scraping. → [`/research/linkedin-posts/`](research/linkedin-posts/)
-- **Other materials** — frameworks, playbooks, and notable articles → [`/research/other/`](research/other/)
+- **16 YouTube transcripts** across all 10 experts — pulled programmatically with the free [`youtube-transcript-api`](https://pypi.org/project/youtube-transcript-api/) (no API key needed). → [`/research/youtube-transcripts/`](research/youtube-transcripts/)
+- **~60 LinkedIn posts** (≈6 per expert) — captured from publicly accessible post URLs and quoted sources, since LinkedIn blocks automated scraping. Each post is labeled `verbatim` or `captured summary` with its source URL, date, and engagement. → [`/research/linkedin-posts/`](research/linkedin-posts/)
+- **Cross-expert synthesis** — recurring themes/frameworks across the whole corpus, with attributions. → [`/research/other/synthesis-key-themes.md`](research/other/synthesis-key-themes.md)
 
 ## How transcripts were collected
 
@@ -52,7 +52,7 @@ scripts/
 
 ## Status
 
-🚧 In progress — collecting and committing incrementally. See the coverage map at the bottom of [`/research/sources.md`](research/sources.md) for what's done vs. pending.
+✅ Collection complete: 10 experts · ~60 LinkedIn posts · 16 YouTube transcripts · 1 synthesis. See the coverage map at the bottom of [`/research/sources.md`](research/sources.md). Built up over a series of small commits (sources → transcripts in batches → LinkedIn posts in batches → synthesis), not one giant drop.
 
 ## A note on accuracy
 

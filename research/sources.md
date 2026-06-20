@@ -86,17 +86,19 @@ Dates reflect when content was published or, where noted, when it was collected 
 
 ## Coverage map
 
-| # | Expert | LinkedIn posts | YouTube transcript | Other |
+| # | Expert | LinkedIn posts | YouTube transcripts | Synthesis |
 |---|--------|:--:|:--:|:--:|
-| 1 | Chris Walker | ⏳ | ⏳ | ⏳ |
-| 2 | Dave Gerhardt | ⏳ | ⏳ | ⏳ |
-| 3 | Justin Welsh | ⏳ | ⏳ | ⏳ |
-| 4 | Amanda Natividad | ⏳ | ⏳ | ⏳ |
-| 5 | Anthony Pierri | ⏳ | ⏳ | ⏳ |
-| 6 | Adam Robinson | ⏳ | ⏳ | ⏳ |
-| 7 | Devin Reed | ⏳ | ⏳ | ⏳ |
-| 8 | Lara Acosta | ⏳ | ⏳ | ⏳ |
-| 9 | Jasmin Alić | ⏳ | ⏳ | ⏳ |
-| 10 | Tas Bober | ⏳ | ⏳ | ⏳ |
+| 1 | Chris Walker | ✅ 6 | ✅ 2 | ✅ |
+| 2 | Dave Gerhardt | ✅ 6 | ✅ 2 | ✅ |
+| 3 | Justin Welsh | ✅ 6 | ✅ 1 | ✅ |
+| 4 | Amanda Natividad | ✅ 6 | ✅ 1 | ✅ |
+| 5 | Anthony Pierri | ✅ 6 | ✅ 1 | ✅ |
+| 6 | Adam Robinson | ✅ 6 | ✅ 2 | ✅ |
+| 7 | Devin Reed | ✅ 6 | ✅ 2 | ✅ |
+| 8 | Lara Acosta | ✅ 6 | ✅ 2 | ✅ |
+| 9 | Jasmin Alić | ✅ 6 | ✅ 2 | ✅ |
+| 10 | Tas Bober | ✅ 6 | ✅ 1 | ✅ |
 
-_Legend: ✅ collected · ⏳ pending · ➖ not applicable. Updated as collection proceeds._
+_Legend: ✅ collected · ⏳ pending · ➖ not applicable._
+
+**Totals:** ~60 LinkedIn posts · 16 YouTube transcripts · 1 cross-expert synthesis ([/research/other/synthesis-key-themes.md](other/synthesis-key-themes.md)).
