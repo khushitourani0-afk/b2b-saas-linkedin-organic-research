@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
 """Batch-fetch YouTube transcripts from a manifest list defined below."""
-import re
 from youtube_transcript_api import YouTubeTranscriptApi
 
 OUTDIR = "research/youtube-transcripts"
 
 # (video_id, title, author, date, slug)
 MANIFEST = [
-    ("m_AQfKsUAwQ", "How to grow on LinkedIn in 2025 with this 3-step system", "Justin Welsh", "2024-08", "justin-welsh-3-step-system"),
-    ("9mOwplVXUC4", "How Chris Walker used personal brand and LinkedIn to scale Refine Labs", "Chris Walker", "unknown", "chris-walker-personal-brand-linkedin"),
-    ("7iVrGQsvqRw", "Content Flywheel: A Game-Changing Strategy", "Chris Walker", "2024-01", "chris-walker-content-flywheel"),
-    ("DaxRlFOOITU", "The Best LinkedIn Content Strategy for 2025", "Lara Acosta", "2025-02", "lara-acosta-best-linkedin-content-2025"),
-    ("Gz_Z5ZQTvzI", "How to Grow Fast and Convert on LinkedIn in 2026", "Lara Acosta", "2025-11", "lara-acosta-grow-convert-2026"),
-    ("0OtTo6yMmZk", "The Fletch $100K/Month LinkedIn Content Playbook", "Anthony Pierri & Robert Kaminski", "unknown", "anthony-pierri-fletch-linkedin-playbook"),
+    ("bGbPr6Z473o", "Dave Gerhardt's Top Advice on Building a Founder Brand in 2025", "Dave Gerhardt", "2025", "dave-gerhardt-founder-brand-2025"),
+    ("Pm8VAqFG4jA", "How Dave Gerhardt Built a B2B Audience of 200,000+", "Dave Gerhardt", "unknown", "dave-gerhardt-200k-audience"),
+    ("t6Yxdw-Sid4", "How to Win with Zero-Click Content", "Amanda Natividad", "unknown", "amanda-natividad-zero-click-content"),
+    ("0jDEfShf3mc", "B2B Content Growth: The Real Strategy for Today", "Devin Reed", "unknown", "devin-reed-b2b-content-growth"),
+    ("mu72K4ezJk0", "Why executives should hit record: leveraging video on LinkedIn", "Devin Reed", "unknown", "devin-reed-executives-video-linkedin"),
+    ("wxXj3ZfVs10", "LinkedIn Plays It Too Safe — Tas Bober on B2B Content", "Tas Bober", "unknown", "tas-bober-linkedin-plays-it-too-safe"),
 ]
 
 
