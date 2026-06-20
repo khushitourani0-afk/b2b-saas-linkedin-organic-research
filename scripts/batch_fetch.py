@@ -6,12 +6,10 @@ OUTDIR = "research/youtube-transcripts"
 
 # (video_id, title, author, date, slug)
 MANIFEST = [
-    ("bGbPr6Z473o", "Dave Gerhardt's Top Advice on Building a Founder Brand in 2025", "Dave Gerhardt", "2025", "dave-gerhardt-founder-brand-2025"),
-    ("Pm8VAqFG4jA", "How Dave Gerhardt Built a B2B Audience of 200,000+", "Dave Gerhardt", "unknown", "dave-gerhardt-200k-audience"),
-    ("t6Yxdw-Sid4", "How to Win with Zero-Click Content", "Amanda Natividad", "unknown", "amanda-natividad-zero-click-content"),
-    ("0jDEfShf3mc", "B2B Content Growth: The Real Strategy for Today", "Devin Reed", "unknown", "devin-reed-b2b-content-growth"),
-    ("mu72K4ezJk0", "Why executives should hit record: leveraging video on LinkedIn", "Devin Reed", "unknown", "devin-reed-executives-video-linkedin"),
-    ("wxXj3ZfVs10", "LinkedIn Plays It Too Safe — Tas Bober on B2B Content", "Tas Bober", "unknown", "tas-bober-linkedin-plays-it-too-safe"),
+    ("nGPpct0KWbc", "Turn LinkedIn Into a $30M ARR Growth Machine", "Adam Robinson", "unknown", "adam-robinson-linkedin-30m-arr-machine"),
+    ("lmFtY9QEZcU", "Adam Robinson's Advice to Build a LinkedIn Founder Brand From 0 to 1", "Adam Robinson", "unknown", "adam-robinson-founder-brand-0-to-1"),
+    ("29C2qGyYjzc", "2025 LinkedIn Strategies That Actually Work", "Jasmin Alić", "2025", "jasmin-alic-2025-linkedin-strategies"),
+    ("9erUhFEkgX4", "How Jasmin Alic Became LinkedIn's #1 Creator — Personal Brand Secrets", "Jasmin Alić", "2025-04", "jasmin-alic-personal-brand-secrets"),
 ]
 
 
@@ -29,7 +27,7 @@ def main():
             tr = api.fetch(vid)
         except Exception as e:
             fail.append((slug, type(e).__name__, str(e)[:120]))
-            print(f"FAIL {slug}: {type(e).__name__}")
+            print(f"FAIL {slug}: {type(e).__name__} {str(e)[:120]}")
             continue
         lines = [
             f"# {title}", "",
