@@ -28,6 +28,7 @@ Full rationale and links for each: [`/research/sources.md`](research/sources.md)
 - **16 YouTube transcripts** across all 10 experts — pulled programmatically with the free [`youtube-transcript-api`](https://pypi.org/project/youtube-transcript-api/) (no API key needed). → [`/research/youtube-transcripts/`](research/youtube-transcripts/)
 - **~60 LinkedIn posts** (≈6 per expert) — captured from publicly accessible post URLs and quoted sources, since LinkedIn blocks automated scraping. Each post is labeled `verbatim` or `captured summary` with its source URL, date, and engagement. → [`/research/linkedin-posts/`](research/linkedin-posts/)
 - **Cross-expert synthesis** — recurring themes/frameworks across the whole corpus, with attributions. → [`/research/other/synthesis-key-themes.md`](research/other/synthesis-key-themes.md)
+- **Playbook / SOP** — a judgment-based operating playbook built from the research, including sourced recommendations, expert disagreements, rejected ideas, original ideas, weaknesses, and who I would not recommend following as a primary model. → [`/PLAYBOOK.md`](PLAYBOOK.md)
 
 ## How transcripts were collected
 
@@ -52,7 +53,9 @@ scripts/
 
 ## Status
 
-✅ Collection complete: 10 experts · ~60 LinkedIn posts · 16 YouTube transcripts · 1 synthesis. See the coverage map at the bottom of [`/research/sources.md`](research/sources.md). Built up over a series of small commits (sources → transcripts in batches → LinkedIn posts in batches → synthesis), not one giant drop.
+✅ Collection complete: 10 experts · ~60 LinkedIn posts · 16 YouTube transcripts · 1 synthesis.
+
+✅ Playbook / SOP complete: see [`/PLAYBOOK.md`](PLAYBOOK.md) for the final operating recommendations and independent judgment sections. See the coverage map at the bottom of [`/research/sources.md`](research/sources.md). Built up over a series of small commits (sources → transcripts in batches → LinkedIn posts in batches → synthesis → playbook), not one giant drop.
 
 ## A note on accuracy
 
